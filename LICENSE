@@ -1,0 +1,28 @@
+DeepNight Logs - Proprietary License (All Rights Reserved)
+
+Copyright (c) 2026 Igor1974 (DeepNight Logs). All rights reserved.
+
+1. Grant of License
+   You are granted a non-exclusive, non-transferable, revocable license to
+   download, install, and use the official compiled releases of DeepNight Logs
+   ("the Software") for personal use. Basic log collection and export features
+   are free; PRO diagnostic features include a 7-day trial and require a valid
+   license key thereafter.
+
+2. Restrictions
+   The source code of the Software is proprietary and closed. You may NOT:
+   - Reverse engineer, decompile, disassemble, or attempt to bypass license
+     verification or integrity checks;
+   - Redistribute modified binaries, repacks, or unofficial builds of the Software;
+   - Remove or alter any copyright notices, branding, or attribution files.
+
+3. Official Distribution
+   Official releases are distributed exclusively via the author's GitHub
+   repository: https://github.com/Igor1974/DeepNight-Logs
+
+4. Disclaimer of Warranty & Limitation of Liability
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM
+   THE USE OF THE SOFTWARE.
